@@ -20,7 +20,7 @@ console.log(div(20,0));
 
 // BMI Calculator
 
-const bmicalculator=(height,weight)=>{
+const bmicalculator=(weight,height)=>{
     let bmi=weight/(height**2);
     return bmi;
 }

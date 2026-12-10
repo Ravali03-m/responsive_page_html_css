@@ -47,7 +47,7 @@ console.log("\n");
 
 // multiplication table
 
-console.log(pattern);
+
 
 
 let number=5;
